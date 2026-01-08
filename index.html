@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>UNIVERSITY NG SANTO TOMAS</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<style>
+@font-face {
+    font-family: 'Sloop-ScriptThree';
+    src: url('fonts/Sloop-ScriptThree.ttf');
+}
+@font-face {
+    font-family: 'Bodoni-72-book';
+    src: url('fonts/Bodoni-72-book.ttf');
+}
+
+body {
+    margin: 0;
+    background-color: #f2b705;
+}
+
+.top-bar {
+    background-color: white;
+    padding: 15px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    
+}
+
+.top-left {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.top-left img {
+    height: 80px;
+    width: auto;
+}
+
+.top-text {
+    font-family: Garamond, "Times New Roman", serif;
+    line-height: 1.2;
+}
+
+.top-text .title {
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.top-text .subtitle {
+    font-size: 14px;
+}
+
+.top-right {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.portal {
+    font-size: 26px;
+    font-weight: bold;
+    font-family: Arial, sans-serif;
+}
+
+.portal .ust {
+    color: #f2b705;
+}
+
+.portal .portal-text {
+    color: black;
+}
+
+.navbar-bottom {
+    background-color: black;
+    padding: 12px 40px;
+    text-align: center;
+    border-bottom: solid 4px #f2b705;
+}
+
+.navbar-bottom ul {
+    list-style: none;
+    display: inline-flex;
+    gap: 40px;
+    margin: 0;
+    padding: 0;
+    
+}
+
+.navbar-bottom a {
+    text-decoration: none;
+    font-family: Garamond, serif;
+    font-size: 22px;
+    color: white;
+    padding-bottom: 5px;
+    display: inline-block;
+    transition: color 0.3s ease, transform 0.3s ease, border-bottom 0.3s ease;
+}
+
+.navbar-bottom a:hover {
+    color: #f2b705;
+    font-size: 24px;
+    border-bottom: 2px solid #f2b705;
+}
+
+.navbar-bottom a.active {
+    color: #f2b705;
+}
+
+.background-all{
+    background-size: cover;
+    background-repeat: no-repeat; 
+    background-position: center; 
+    background-attachment: fixed; 
+    padding-bottom: 50px;
+}
+
+.section2 {
+    padding: 40px;
+    background-color: #e0e0e0;
+}
+
+.content-wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+}
+
+
+.text-side {
+    flex: 1;
+}
+
+.title2 {
+    font-size: 28px;
+    color: #f2b705;
+    text-align: center;
+    background-color: black;
+    font-family:'Bodoni-72-book';
+    padding: 12px;
+    border-bottom: solid 4px #f2b705;
+}
+
+.description {
+    font-size: 22px;
+    font-family: Garamond;
+}
+
+.image-side {
+    flex: 50px;
+    text-align: right;
+
+}
+
+.image-side img {
+    width: 500px;   
+    height: auto;
+    border: solid 4px #f2b705;
+}
+
+.hehe{
+    text-align: center;
+    font-family:'Bodoni-72-book';
+    font-size: 20px;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="top-bar">
+    <div class="top-left">
+        <img src="USTLOGO.png" alt="UST Logo">
+        <div class="top-text">
+            <div class="subtitle">PONTIFICIAL AND ROYAL</div>
+            <div class="title">UNIVERSITY OF SANTO TOMAS</div>
+            <div class="subtitle">THE CATHOLIC UNIVERSITY OF THE PHILIPPINES</div>
+        </div>
+    </div>
+
+    <div class="top-right">
+        <div class="portal">
+            <span class="ust">MyUSTe</span><span class="portal-text">Portal</span>
+        </div>
+    </div>
+</div>
+
+<div class="navbar-bottom">
+    <ul>
+        <li><a href="index.html" class="active">HOME</a></li>
+        <li><a href="indexgrade.html">GRADES</a></li>
+        <li><a href="clubs.html">CLUBS</a></li>
+    </ul>
+</div>
+
+<div class="background-all">
+        <img src="USTBG.png" alt="USTBG">
+
+<div class="title2">BACKGROUND OF UST</div>
+<div class="section2">
+    <div class="content-wrapper">
+     <div class="textpart">
+            <p class="description">
+    The University of Santo Tomas (UST) is the oldest existing university in Asia, founded in 1611 by Spanish Dominican friars in Manila, Philippines. 
+    Established with a strong commitment to faith, education, and service, UST has grown into one of the country’s leading institutions of higher learning. 
+    Guided by its Catholic identity, the university emphasizes the holistic formation of students—intellectual, moral, and spiritual. 
+    Over the centuries, UST has played a significant role in Philippine history, producing national leaders, professionals, and cultural figures. 
+    Today, it continues to uphold its rich traditions while adapting to modern academic and societal needs, shaping generations of globally 
+    competitive and socially responsible Thomasians.
+
+
+            </p>
+        </div>  
+        
+  <div class="image-side">
+            <img src="USTPIC1.jpg" alt="UST Background">
+        </div>
+
+    </div>
+</div>
+
+<footer class="hehe">
+    &copy; 2025 UST. Venice David. 10E.
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>

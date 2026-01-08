@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://pyscript.net/releases/2024.1.1/core.css">
+    <script type="module" src="https://pyscript.net/releases/2024.1.1/core.js"></script>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <title>UNIVERSITY NG SANTO TOMAS - GRADES</title>
+<style>
+
+@font-face {
+    font-family: 'Sloop-ScriptThree';
+    src: url('fonts/Sloop-ScriptThree.ttf');
+}
+@font-face {
+    font-family: 'Bodoni-72-book';
+    src: url('fonts/Bodoni-72-book.ttf');
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    background-image: url('USTBG.png');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-attachment: fixed;
+    background-color: #f2b705;
+}
+
+.top-bar {
+    background-color: white;
+    padding: 15px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.top-left {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.top-left img {
+    height: 80px;
+}
+
+.top-text {
+    font-family: Garamond, serif;
+    line-height: 1.2;
+}
+
+.top-text .title {
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.top-text .subtitle {
+    font-size: 14px;
+}
+
+.portal {
+    font-size: 26px;
+    font-weight: bold;
+    font-family: Arial, sans-serif;
+}
+
+.portal .ust {
+    color: #f2b705;
+}
+
+.navbar-bottom {
+    background-color: black;
+    padding: 12px 40px;
+    text-align: center;
+    border-bottom: 4px solid #f2b705;
+}
+
+.navbar-bottom ul {
+    list-style: none;
+    display: inline-flex;
+    gap: 40px;
+    margin: 0;
+    padding: 0;
+}
+
+.navbar-bottom a {
+    text-decoration: none;
+    font-family: Garamond, serif;
+    font-size: 22px;
+    color: white;
+    padding-bottom: 5px;
+    display: inline-block;
+}
+
+.navbar-bottom a:hover {
+    color: #f2b705;
+    transform: scale(1.1);
+    border-bottom: 2px solid #f2b705;
+}
+
+.navbar-bottom a.active {
+    color: #f2b705;
+}
+
+.page-wrapper {
+    max-width: 520px;
+    margin: 40px auto;
+}
+
+.studentinfo, .allgrades {
+    background-color: #f2b705;
+    padding: 25px;
+    margin-bottom: 25px;
+    text-align: center;
+}
+
+.name-container, section, h2 {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    font-family: 'Bodoni-72-book';
+    color: black;
+}
+
+.name-container, .section, h2 {
+    font-size: 22px;
+}
+
+input {
+    padding: 6px;
+    width: 200px;
+    text-align: center;
+    color: black;
+    border: 1px solid #aaa;
+    font-family: 'Bodoni-72-book';
+}
+
+.allgrades h3 {
+    font-family: 'Bodoni-72-book';
+    color: black;
+    font-size: 26px;
+    margin-bottom: 20px;
+}
+
+.grades-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 20px;
+    font-family: 'Bodoni-72-book';
+}
+
+.gradeobj {
+    width: 45%;
+}
+
+.gradeobj label {
+    display: block;
+    margin-bottom: 5px;
+    color: black;
+    font-weight: bold;
+}
+
+button {
+    display: block;
+    margin: 0 auto 30px;
+    padding: 15px 35px;
+    font-family: 'Bodoni-72-book';
+    font-size: 20px;
+    background-color: #f2b705;
+    color: white;
+    border: 2px solid black;
+    cursor: pointer;
+}
+
+#res {
+    text-align: center;
+    padding: 20px;
+    font-family: 'Bodoni-72-book';
+    font-size: 26px;
+    color: black;
+    background-color: #a3a3a3;
+    margin-bottom: 15px;
+}
+
+#gwa {
+    text-align: center;
+    padding: 20px;
+    font-family: 'Bodoni-72-book';
+    font-size: 32px;
+    color: black;
+    background-color: #a3a3a3;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="top-bar">
+    <div class="top-left">
+        <img src="USTLOGO.png" alt="UST Logo">
+        <div class="top-text">
+            <div class="subtitle">PONTIFICIAL AND ROYAL</div>
+            <div class="title">UNIVERSITY OF SANTO TOMAS</div>
+            <div class="subtitle">THE CATHOLIC UNIVERSITY OF THE PHILIPPINES</div>
+        </div>
+    </div>
+
+    <div class="portal">
+        <span class="ust">MyUSTe</span>Portal
+    </div>
+</div>
+
+<div class="navbar-bottom">
+    <ul>
+        <li><a href="index.html" class="active">HOME</a></li>
+        <li><a href="indexgrade.html">GRADES</a></li>
+        <li><a href="clubs.html">CLUBS</a></li>
+    </ul>
+</div>
+
+<div class="page-wrapper">
+
+    <div class="studentinfo">
+     <div class="name-container">
+    <div>
+        <h2>FIRST NAME</h2>
+        <input type="text" id="firstname">
+    </div>
+    <div>
+        <h2>LAST NAME</h2>
+        <input type="text" id="lastname">
+    </div>
+</div>
+<br>
+<div class="section">
+    <h2>GRADE & SECTION</h2>
+    <input type="text" id="gradesection">
+</div>
+</div>
+<br>
+
+<div class="allgrades">
+<h3>ENTER YOUR GRADES:</h3>
+<div class="grades-container">
+    <div class="gradeobj">
+        <label>SCIENCE</label>
+        <input type="number" id="science">
+    </div>
+    <div class="gradeobj">
+        <label>MATH</label>
+        <input type="number" id="math">
+    </div>
+    <div class="gradeobj">
+        <label>ENGLISH</label>
+        <input type="number" id="english">
+    </div>
+    <div class="gradeobj">
+        <label>FILIPINO</label>
+        <input type="number" id="filipino">
+    </div>
+    <div class="gradeobj">
+        <label>ICT</label>
+        <input type="number" id="ict">
+    </div>
+    <div class="gradeobj">
+        <label>PE</label>
+        <input type="number" id="pe">
+    </div>
+</div>
+</div>
+
+<br><br>
+<script type="py" src="indexgrade.py"></script>
+<button py-click="calculateGWA">COMPUTE</button>
+
+<h2 id="res"></h2>
+<h2 id="gwa"></h2>
+
+</body>
+</html>
